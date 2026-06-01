@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://c1jburv8doa31"]
+
+[node name="CustomerScene" type="Node2D" unique_id=1790634260]
+
+[node name="CustomerCharacter" type="AnimatedSprite2D" parent="." unique_id=1678553419]
+
+[node name="OrderBubble" type="Sprite2D" parent="." unique_id=434409432]
+
+[node name="OrderTimerBar" type="Sprite2D" parent="." unique_id=501689772]
+
+[node name="CustomerTimer" type="Timer" parent="." unique_id=1715639573]
+
+[node name="CoinReward" type="AnimatedSprite2D" parent="." unique_id=1453758051]

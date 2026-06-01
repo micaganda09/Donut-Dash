@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://bx6yrg0ol3or4"]
+
+[node name="HUD" type="CanvasLayer" unique_id=1672284337]
+
+[node name="ScoreLabel" type="Label" parent="." unique_id=1866267763]
+offset_left = 5.0
+offset_top = 32.0
+offset_right = 66.0
+offset_bottom = 55.0
+text = "Score: 0"
+
+[node name="RoundLabel" type="Label" parent="." unique_id=630639122]
+offset_right = 40.0
+offset_bottom = 23.0
+text = "Round 1"
+
+[node name="CustomerCountLabel" type="Label" parent="." unique_id=1309193468]
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="Message" type="Label" parent="." unique_id=348878753]
+offset_left = 12.0
+offset_top = 75.0
+offset_right = 52.0
+offset_bottom = 98.0
+text = "Customer 1/10"
+
+[node name="StartButton" type="Button" parent="." unique_id=2047404181]
+offset_left = 17.0
+offset_top = 114.0
+offset_right = 63.0
+offset_bottom = 145.0
+text = "Start"

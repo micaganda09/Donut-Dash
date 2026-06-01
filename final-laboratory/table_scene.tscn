@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://b2n6t25ex347"]
+
+[node name="TableScene" type="Node2D" unique_id=1332037519]
+
+[node name="DonutBox" type="Sprite2D" parent="." unique_id=1481011140]
+
+[node name="TakeOutBox" type="Sprite2D" parent="." unique_id=780571789]
+
+[node name="DonutBase" type="Sprite2D" parent="." unique_id=736849181]
+
+[node name="SyrupBottle_Strawberry" type="Sprite2D" parent="." unique_id=1108179317]
+
+[node name="SyrupBottle_Chocolate" type="Sprite2D" parent="." unique_id=1875388519]
+
+[node name="SyrupBottle_Caramel" type="Sprite2D" parent="." unique_id=493200525]
+
+[node name="Topping_Marshmallow" type="Sprite2D" parent="." unique_id=813541406]
+
+[node name="Topping_Sprinkles" type="Sprite2D" parent="." unique_id=917714915]
+
+[node name="Topping_Oreo" type="Sprite2D" parent="." unique_id=2134676833]
+
+[node name="OrderValidator" type="Node" parent="." unique_id=2059151153]
